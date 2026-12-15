@@ -1,0 +1,6 @@
+# Needed for "Analyse a region" (live flood search). Install with:
+#   .\venv314\Scripts\python.exe -m pip install -r requirements-live.txt
+earthengine-api
+torch
+segmentation-models-pytorch
+rasterio

@@ -1,0 +1,38 @@
+{
+  "name": "Dadu and Manchar Lake",
+  "origin": [
+    67.5,
+    26.75
+  ],
+  "bounds": [
+    67.5,
+    26.2442571,
+    68.0057429,
+    26.75
+  ],
+  "pre_dates": [
+    "2022-05-01",
+    "2022-06-10"
+  ],
+  "flood_dates": [
+    "2022-08-26",
+    "2022-09-09"
+  ],
+  "mapped_km2": 2827.175048828125,
+  "optical_clear_fraction": 1.0,
+  "methods": {
+    "radar": {
+      "flood_km2": 429.4881896972656,
+      "n_regions": 5659,
+      "cropland_km2": 314.100830078125,
+      "builtup_km2": 4.609844207763672
+    },
+    "bayes": {
+      "flood_km2": 423.02117919921875,
+      "n_regions": 5350,
+      "cropland_km2": 311.2463073730469,
+      "builtup_km2": 2.884152889251709
+    }
+  },
+  "reference": null
+}

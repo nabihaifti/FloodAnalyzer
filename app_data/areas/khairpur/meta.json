@@ -1,0 +1,38 @@
+{
+  "name": "Khairpur",
+  "origin": [
+    68.5,
+    27.75
+  ],
+  "bounds": [
+    68.5,
+    27.2442571,
+    69.0057429,
+    27.75
+  ],
+  "pre_dates": [
+    "2022-05-01",
+    "2022-06-10"
+  ],
+  "flood_dates": [
+    "2022-08-26",
+    "2022-09-09"
+  ],
+  "mapped_km2": 2802.677734375,
+  "optical_clear_fraction": 1.0,
+  "methods": {
+    "radar": {
+      "flood_km2": 537.6063842773438,
+      "n_regions": 7012,
+      "cropland_km2": 313.15899658203125,
+      "builtup_km2": 6.371128559112549
+    },
+    "bayes": {
+      "flood_km2": 625.2732543945312,
+      "n_regions": 6914,
+      "cropland_km2": 370.4127502441406,
+      "builtup_km2": 5.575885772705078
+    }
+  },
+  "reference": null
+}

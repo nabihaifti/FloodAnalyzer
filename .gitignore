@@ -1,0 +1,28 @@
+# Virtual environments and caches
+venv*/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Generated at run time
+live_results/
+globe/overlays/*.png
+!globe/overlays/keep.txt
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets: never commit these
+.env
+*.env
+credentials*.json
+service-account*.json
+.streamlit/secrets.toml
+
+# Model weights are about 94 MB each (under GitHub's 100 MB limit).
+# To keep them out of the repository, remove the "#" from the next line.
+# models/*.pt

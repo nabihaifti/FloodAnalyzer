@@ -1,0 +1,33 @@
+{
+  "bounds": [
+    67.5,
+    26.24407744,
+    68.00592256,
+    26.75
+  ],
+  "pre_dates": [
+    "2022-05-01",
+    "2022-06-10"
+  ],
+  "flood_dates": [
+    "2022-08-26",
+    "2022-09-09"
+  ],
+  "mapped_km2": 2827.175048828125,
+  "methods": {
+    "radar": {
+      "flood_km2": 429.488175809056,
+      "n_regions": 5659,
+      "confidence": 0.9289711117744446
+    },
+    "bayes": {
+      "flood_km2": 422.44146561043453,
+      "n_regions": 5383,
+      "confidence": 0.9588319659233093
+    }
+  },
+  "optical_clear_fraction": 1.0,
+  "min_region_px": 20,
+  "slope_limit": 5,
+  "reference": null
+}

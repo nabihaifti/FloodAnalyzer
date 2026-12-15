@@ -1,0 +1,38 @@
+{
+  "name": "Mehar and Khairpur Nathan Shah",
+  "origin": [
+    67.55,
+    27.3
+  ],
+  "bounds": [
+    67.55,
+    26.7942571,
+    68.0557429,
+    27.3
+  ],
+  "pre_dates": [
+    "2022-05-01",
+    "2022-06-10"
+  ],
+  "flood_dates": [
+    "2022-08-26",
+    "2022-09-09"
+  ],
+  "mapped_km2": 2813.80712890625,
+  "optical_clear_fraction": 1.0,
+  "methods": {
+    "radar": {
+      "flood_km2": 1214.10595703125,
+      "n_regions": 5756,
+      "cropland_km2": 1018.867431640625,
+      "builtup_km2": 8.122074127197266
+    },
+    "bayes": {
+      "flood_km2": 1294.89111328125,
+      "n_regions": 5662,
+      "cropland_km2": 1075.463134765625,
+      "builtup_km2": 8.300055503845215
+    }
+  },
+  "reference": null
+}
